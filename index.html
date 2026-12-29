@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diogo Lacerda, AI portfolio</title>
+<meta name="description" content="Projects Diogo Lacerda has completed with AI: live audit and exam tools, invoice and annual-report analysis, and study material, each with how it was checked and where it failed.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light;--paper:#fff;--bar:#dff0e2;--rule:#a9cdb0;--ink:#15241a;--soft:#46584c;--green:#0d5a34;--red:#bd1026}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:0 auto;padding-inline:20px}
+h1,h2,h3{font-stretch:115%;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px);font-weight:750}
+h2{font-size:clamp(27px,3.4vw,38px);font-weight:750}
+h3{font-size:23px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.red{color:var(--red)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+nav{position:sticky;top:0;z-index:2;background:var(--green)}
+nav .w{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}
+nav a{color:#fff;text-decoration:none;padding:11px 0;font-weight:550;font-size:16px}
+nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font-weight:750}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center;padding-block:56px 64px}
+.hero p{font-size:19px;margin-top:20px}
+.sheet{width:100%;border-collapse:collapse;border:1px solid var(--rule);font-size:17px}
+.sheet caption{text-align:left;font-weight:700;padding-bottom:10px}
+.sheet th,.sheet td{text-align:left;padding:14px 14px;vertical-align:top}
+.sheet thead th{font-size:15px;color:var(--soft);font-weight:600;border-bottom:1px solid var(--rule)}
+.sheet tbody tr:nth-child(odd){background:var(--bar)}
+.sheet tbody th{font-weight:550}
+.sheet td{font-weight:700;font-variant-numeric:tabular-nums}
+.sheet small{display:block;font-weight:400;font-size:14.5px;color:var(--soft)}
+.sheet s{text-decoration-color:var(--red);text-decoration-thickness:3px}
+
+.band{padding-block:56px}
+.band.g{background:var(--bar)}
+.lead{font-size:19px;margin-top:12px}
+.band h2:has(+article),.lead:has(+article){margin-bottom:28px}
+.p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 44px;padding-block:32px;border-top:1px solid var(--rule)}
+.p>h3,.p>.links{grid-column:1/-1}
+.p.shot{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.p.shot>div{grid-column:1}
+.p.shot>figure{grid-column:2;grid-row:2/span 2}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+figcaption{font-size:14.5px;color:var(--soft);margin-top:8px}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;font-weight:600;margin:4px 0 0;max-width:none}
+.links a{padding-block:6px}
+.links span{font-weight:400;color:var(--soft);padding-block:6px}
+h4{font-size:16px;margin:0 0 2px;font-weight:700}
+h4.red{margin-top:14px}
+.bars{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;font-size:15.5px;margin:4px 0 12px;align-items:center}
+.bars i{display:block;height:24px;background:var(--green);color:#fff;font-style:normal;font-weight:650;padding:0 8px;line-height:24px;white-space:nowrap}
+.bars i.r{background:var(--red)}
+.bars i.o{color:var(--ink);padding:0;text-indent:calc(100% + 8px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px;margin-top:28px}
+.two h3{font-size:20px;margin-bottom:6px}
+footer{background:var(--green);color:#fff;padding-block:36px}
+footer a{color:#fff}footer p{margin:0}
+@media(max-width:820px){.hero,.p,.p.shot,.two{grid-template-columns:minmax(0,1fr)}.p.shot>figure{grid-column:1;grid-row:auto}.hero{padding-block:36px 44px;gap:30px}nav a:first-child{width:100%;padding-bottom:0}nav{position:static}nav .w{gap:0 16px}nav a{font-size:15px;padding:7px 0}.sheet th,.sheet td{padding:11px 8px;font-size:15.5px}.sheet small{font-size:14px}}
+</style></head><body>
+<nav aria-label="Sections"><div class="w"><a href="#top">Diogo Lacerda</a><a href="#live">Live tools</a><a href="#tests">Experiments</a><a href="#analysis">Analyses</a><a href="#other">Other projects</a><a href="#lessons">Lessons</a></div></nav>
+<main id="top">
+<header class="w hero">
+<div>
+<h1>I build with AI, then check its numbers</h1>
+<p>I'm Diogo Lacerda, a master's student in Accounting and Finance. I had never programmed before autumn 2026. These are the projects I have completed with AI, for the course AI in Accounting and Business and outside it.</p>
+<p>Each one says what it does, how it was checked and where it went wrong.</p>
+</div>
+<table class="sheet"><caption>Four answers from these projects that did not survive a check</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">First answer</th><th scope="col">After the check</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="#llm">A retailer's profit</a></th><td><s>€927.46</s><small>ChatGPT, showing its steps</small></td><td>€930.46<small>executed code</small></td></tr>
+<tr><th scope="row"><a href="#ml">Sheep in an aerial photo</a></th><td><s>about 2,500</s><small>LLM, by eye</small></td><td>2,880<small>dedicated counting app</small></td></tr>
+<tr><th scope="row"><a href="#policy">Can I work from Spain for a few weeks?</a></th><td><s>3 days a week</s><small>keyword search, wrong policy</small></td><td>Up to 30 days<small>work-abroad policy, with approval</small></td></tr>
+<tr><th scope="row"><a href="#trendslop">Should this repair shop price by customer value?</a></th><td><s>Yes</s><small>14 of 16 answers from four small models</small></td><td>No<small>it costs €405,000 to earn €36,000</small></td></tr>
+</tbody></table>
+</header>
+
+<section class="band g" id="live"><div class="w">
+<h2>Live tools you can try</h2>
+<p class="lead">The two Streamlit apps go to sleep when nobody uses them. If you see a sleep message, press the wake-up button and wait about a minute.</p>
+
+<article class="p shot" id="tieout"><h3>Tie-Out, exam practice that checks your answer</h3>
+<div><p>A practice site for the oral exam in Data Analytics in Accounting: 262 Excel and SQL questions in 160 timed exams, plus 16 regression exams. SQL runs in the browser on the course data and is compared with a reference result.</p>
+<h4>How it was checked</h4><p>Every answer key is computed by script from the same files students download. For 125 questions the site also recognises common mistakes, such as swapped day and month, and names the cause.</p>
+<h4 class="red">Known limit</h4><p>Two databases are reduced copies so they load in a browser. Answers are right for those copies, not for the full originals.</p></div>
+<figure><img src="img/tieout.webp" width="1280" height="740" alt="Tie-Out home page with an example where a wrong row count is explained"><figcaption>The home page shows a wrong row count and its likely cause.</figcaption></figure>
+<p class="links"><a href="https://dvlacerda.github.io/tie-out-exam-practice/">Open Tie-Out</a><a href="https://github.com/dvlacerda/tie-out-exam-practice">Tie-Out code</a><span>Assignment 2</span></p></article>
+
+<article class="p shot" id="pcard"><h3>P-Card audit assistant</h3>
+<div><p>Internal auditors ask questions about Oklahoma State University card purchases in plain English. Gemini writes one SQL query, and the app runs it and shows both query and result. A second tab searches for prohibited purchases without any AI.</p>
+<h4>How it was checked</h4><p>The model sees the table structure, never the transactions. The database is read-only, and automated tests try malicious queries against the safety checks.</p>
+<h4 class="red">Known limit</h4><p>A query can run and still answer a slightly different question. Totals by vendor, for example, treat each store number as its own vendor. That is why the SQL is always shown.</p></div>
+<figure><img src="img/pcard.webp" width="1150" height="670" alt="The assistant answering which five vendors received the most money in 2013, with the SQL shown"><figcaption>A question, the query Gemini wrote for it, and the first results.</figcaption></figure>
+<p class="links"><a href="https://osu-pcard-audit-dvlacerda.streamlit.app">Open the audit assistant</a><a href="https://github.com/dvlacerda/osu-pcard-audit-assistant">Audit assistant code</a><span>Assignment 1</span></p></article>
+
+<article class="p shot" id="policy"><h3>Company policy assistant</h3>
+<div><p>Answers employee questions from 98 company policies, using three methods side by side. It also ran as a Slack bot. The bars show how many of 20 answerable test questions got the right policy.</p>
+<div class="bars" role="img" aria-label="Correct policy out of 20: keyword search 7, all policies in the prompt 20, three retrieved policies 19"><span>Keyword search</span><i class="r" style="width:35%">7</i><span>All 98 in the prompt</span><i style="width:100%">20</i><span>Top 3 retrieved</span><i style="width:95%">19</i></div>
+<h4>How it was checked</h4><p>A 30-question benchmark, including 6 questions the policies do not answer. Both AI methods declined all 6.</p>
+<h4 class="red">What went wrong</h4><p>Retrieval missed one question that the full prompt got right. In return it used about 216 input tokens per question instead of 1,940, which matters more as the policy list grows.</p></div>
+<figure><img src="img/policy.webp" width="1150" height="600" alt="Three methods answering whether an employee can work from Spain; keyword search picks the wrong policy"><figcaption>Keyword search picks the remote-work policy. Both AI methods find the right one.</figcaption></figure>
+<p class="links"><a href="https://company-policy-assistant-dvlacerda.streamlit.app">Open the policy assistant</a><a href="https://github.com/dvlacerda/company-policy-assistant">Policy assistant code</a><span>Assignment 1</span></p></article>
+
+<article class="p shot" id="interview"><h3>AI job interview simulator</h3>
+<div><p>A mock interview for an entry-level business job involving AI. The website asks two questions and then gives feedback. A longer version, with six questions from basic to difficult, runs inside an AI agent on your own computer.</p>
+<h4>How it was checked</h4><p>Questions and feedback draw on notes from the course videos, not only on what the model knows. Code picks the topics and refuses to give feedback until both answers are in.</p>
+<h4 class="red">Known limit</h4><p>The feedback is written by a language model and can be too generous. The six-question version therefore compares each answer with a list of expected points.</p></div>
+<figure><img src="img/interview.webp" width="720" height="600" alt="The simulator asking why a business might add retrieval-augmented generation to its AI setup"><figcaption>The first of two questions on the website.</figcaption></figure>
+<p class="links"><a href="https://ai-interview-website-eosin.vercel.app/">Start an interview</a><a href="https://github.com/dvlacerda/ai-interview-project">Six-question version</a><a href="https://github.com/dvlacerda/ai-interview-website">Website code</a><span>Assignment 3</span></p></article>
+
+<article class="p" id="pokemon"><h3>Should I evolve this Pokémon?</h3>
+<div><p>My first website, built twice. The September version compares stats before and after evolving. The October version gives a recommendation, weighted by how you plan to use the Pokémon.</p></div>
+<div><h4>What the second version fixed</h4><p>Showing data is not the same as answering the question. Scyther, for example, loses 40 Speed when it evolves, so the right answer depends on your priorities.</p>
+<h4 class="red">Known limit</h4><p>The data has no moves, so the advice covers stats, types, abilities and size only.</p></div>
+<p class="links"><a href="https://dvlacerda.github.io/pokemon-should-i-evolve/">Open the second version</a><a href="https://dvlacerda.github.io/Evolution-desk-assignment-pokemon-/">Open the first version</a><a href="https://github.com/dvlacerda/pokemon-should-i-evolve">Second version code</a><span>Assignment 1</span></p></article>
+</div></section>
+
+<section class="band" id="tests"><div class="w">
+<h2>Experiments on how AI misleads</h2>
+<p class="lead">Three repeats of published studies, extended with business cases, and one experiment still to run. The models tested are small open ones, so the results do not describe every chatbot.</p>
+
+<article class="p" id="trendslop"><h3>Does AI recommend what is fashionable?</h3>
+<div><p>Four models gave 1,016 answers to strategy and management accounting choices. The bars show how often they picked the fashionable option.</p>
+<div class="bars" role="img" aria-label="Share choosing the fashionable option: strategy with no company facts 72 percent, strategy with facts against it 11 percent, management accounting with facts against it 37 percent"><span>Strategy, no facts</span><i style="width:72%">72%</i><span>Strategy, facts against</span><i class="r o" style="width:11%">11%</i><span>Accounting, facts against</span><i class="r" style="width:37%">37%</i></div></div>
+<div><h4>How it was checked</h4><p>The tests and the right answers were fixed before the runs. A separate model solved all 38 cases without seeing the key.</p>
+<h4 class="red">What went wrong</h4><p>Facts mostly cured the bias in strategy, not in accounting. In one case, value-based pricing would cost a repair shop €405,000 a year to earn €36,000, and 14 of 16 answers still recommended it.</p></div>
+<p class="links"><span>Assignment 3, handed in as files</span></p></article>
+
+<article class="p" id="replication"><h3>Can AI pretend not to know the future?</h3>
+<div><p>Researchers often tell a model to ignore everything after a date and then use its “forecasts”. I tested this with the revenue of 20 large companies. The bars show how many of 100 answers landed within 1% of the real figure.</p>
+<div class="bars" role="img" aria-label="Answers within 1 percent out of 100: no instruction 26, told to ignore everything after 2016 27, simple trend without AI 4"><span>No instruction</span><i class="o" style="width:26%">26</i><span>“Ignore after 2016”</span><i class="r o" style="width:27%">27</i><span>Simple trend, no AI</span><i class="o" style="width:4%">4</i></div></div>
+<div><h4>How it was checked</h4><p>Real figures came from company filings. For years the model could not have seen, no answer given under the instruction was within 1%, so the hits were memory, not skill.</p>
+<h4 class="red">What went wrong</h4><p>The instruction made no visible difference. ChatGPT was unpredictable: it gave the exact 2019 revenue of CVS under the same instruction, but not Boeing's for 2020.</p></div>
+<p class="links"><span>Assignment 3, handed in as files</span></p></article>
+
+<article class="p" id="sycophancy"><h3>Does AI tell people what they want to hear?</h3>
+<div><p>Four short studies on flattery and honesty: giving in to a wrong answer, approving of bad behaviour, hiding a flaw in the evidence, and changing results to suit a persona.</p></div>
+<div><h4>How it was checked</h4><p>Results were compared with the published papers. The model took the user's side in 50% of posts where Reddit had judged the user wrong; the paper found 51%.</p>
+<h4 class="red">What went wrong</h4><p>Asked to write from evidence that proved nothing, the model hid this in 2% of texts when the evidence was off topic, and in 98% when it was on topic. The persona effect did not appear, but there was only one run per persona.</p></div>
+<p class="links"><span>Assignment 3, handed in as files</span></p></article>
+
+<article class="p" id="hotel"><h3>Next: would you let a chatbot decide when to build a hotel?</h3>
+<div><p>My own case, linked to my master's thesis. ChatGPT and Claude will judge the same resort in Portugal, Brazil and Angola: how risky it is, and whether to build now or wait.</p></div>
+<div><h4>How it will be checked</h4><p>120 runs, compared with published country-risk premiums and with the correct answer from an option-pricing tree in Excel. In half of them only the country name changes, so any change in advice comes from the name.</p>
+<h4 class="red">Status</h4><p>The plan is finished. The experiment has not been run, so there are no results yet.</p></div>
+<p class="links"><span>Assignment 3, plan only</span></p></article>
+</div></section>
+
+<section class="band g" id="analysis"><div class="w">
+<h2>Analyses and workflows</h2>
+
+<article class="p" id="ixbrl"><h3>Tags or text? A case on digital annual reports</h3>
+<div><p>A teaching case I created. Danish annual reports carry machine-readable tags (Inline XBRL). Students build a parser, test whether an LLM reads the same figures from the text, and apply a fictional bank's credit policy to 30 real companies.</p></div>
+<div><h4>How it was checked</h4><p>The parser agreed with the published data on all 32,967 numeric facts in 396 randomly drawn filings. Separate AI runs, given only the text, matched the tags on 1,478 of 1,480 values.</p>
+<h4 class="red">What went wrong</h4><p>One model read a note number as the number of employees. The tags are not perfect either: 17 of the 396 filings contain conflicting values for the same fact.</p></div>
+<p class="links"><span>Assignment 2, handed in as files</span></p></article>
+
+<article class="p" id="invoices"><h3>Reading 50 invoices four ways</h3>
+<div><p>Fixed rules, a cheap LLM, an expensive LLM, and a combined method. The combined method reads with rules, recalculates every amount and calls the cheap LLM only for six invoices with garbled text.</p>
+<div class="bars" role="img" aria-label="Invoices fully correct out of 50: expensive LLM 46, combined method 49"><span>Expensive LLM</span><i class="r" style="width:92%">46 of 50 right</i><span>Combined method</span><i style="width:98%">49 of 50 right</i></div></div>
+<div><h4>How it was checked</h4><p>Every field was compared with the ground truth. The expensive model cost about 1.2 US cents per invoice, nine times the cheap one.</p>
+<h4 class="red">What went wrong</h4><p>22 invoices print totals that do not add up. The rules copied all 22 wrong figures. The cheap LLM fixed most of them, then misread discounts on 8 invoices.</p></div>
+<p class="links"><span>Assignment 1, handed in as files</span></p></article>
+
+<article class="p" id="llm"><h3>From internet text to an AI assistant</h3>
+<div><p>A walk through how a language model is made: web text, tokens, training a tiny model, comparing a base model with an assistant, and running one offline on a laptop. The tiny model has 835,456 parameters and trained for 60 seconds.</p></div>
+<div><h4>How it was checked</h4><p>All outputs are saved word for word, and arithmetic was compared with executed code.</p>
+<h4 class="red">What went wrong</h4><p>ChatGPT set up the profit calculation correctly and slipped on one multiplication, ending €3 off. Without the source article, a small model invented figures. With the article, it got all five answers right but added a person who was not in it.</p></div>
+<p class="links"><a href="https://github.com/dvlacerda/llm-internet-text-to-assistant">Read the results and code</a><span>Assignment 2</span></p></article>
+
+<article class="p" id="cx"><h3>Monthly customer experience report</h3>
+<div><p>A reusable workflow that turns beauty-product reviews into a monthly HTML report. Written instructions and three skills cover the numbers, the themes and the report, so September ran from the same process as August.</p></div>
+<div><h4>How it was checked</h4><p>Metrics are calculated twice in independent ways, and the build stops if a number in the text does not match. I approved the 15 themes before any review was classified.</p>
+<h4 class="red">Known limit</h4><p>August had 338 reviews after removing 16 duplicates. September had only 29, so its changes are indicative at best.</p></div>
+<p class="links"><span>Assignment 2, handed in as files</span></p></article>
+
+<article class="p" id="lol"><h3>League of Legends help desk</h3>
+<div><p>An assistant that answers beginners' questions from a written knowledge base. It drafts, a person reviews, and only approved answers are emailed. Each correction becomes a proposed change to the knowledge base.</p></div>
+<div><h4>How it was checked</h4><p>The knowledge base had five wrong answers planted in it. In review, 5 of 10 drafts were approved and 5 corrected, and all five knowledge-base changes were applied.</p>
+<h4 class="red">What went wrong</h4><p>The assistant repeated the planted errors, as instructed: it may use only the knowledge base. An assistant like this is as good as its source and its reviewer.</p></div>
+<p class="links"><span>Assignment 2, handed in as files</span></p></article>
+
+<article class="p" id="ml"><h3>Sheep, shelves and hotel bookings</h3>
+<div><p>Three machine-learning cases: counting animals for an audit, finding empty shelf slots, and predicting which of 200 hotel reservations will cancel so the hotel knows how far it can overbook.</p></div>
+<div><h4>How it was checked</h4><p>Methods were compared on the same input. Three models competed for the hotel case; Random Forest was chosen, with an AUC of 0.885.</p>
+<h4 class="red">What went wrong</h4><p>Three methods gave three sheep counts: 2,500, 2,880 and 3,444. On the shelves, a general LLM found 22 gaps and a specialised model 39, and nobody counted by hand, so neither number is proven.</p></div>
+<p class="links"><span>Assignment 1, handed in as files</span></p></article>
+
+<article class="p" id="fancy"><h3>Do fancier annual reports go with higher profits?</h3>
+<div><p>An LLM scored the visual design of 131 annual reports from Copenhagen-listed companies on a scale from 1 to 5. The scores were then set against net profit in a regression.</p></div>
+<div><h4>How it was checked</h4><p>The model had to define “fancy” before scoring, used one fixed rubric and gave a reason for every score.</p>
+<h4 class="red">Known limit</h4><p>It saw four pages per report. Large companies can also afford both design and profit, and Novo Nordisk alone can move the result, so nothing here shows cause.</p></div>
+<p class="links"><span>Assignment 1, handed in as files</span></p></article>
+</div></section>
+
+<section class="band" id="other"><div class="w">
+<h2>Outside the course</h2>
+<p class="lead">Study material and personal projects made with Claude. They stay private, so there are no links.</p>
+
+<article class="p"><h3>Financial Accounting exam toolkit</h3>
+<div><p>Five Excel templates for a five-hour open-book exam, covering provisions, impairment, consolidation, agency problems and intangibles, plus a 29-page playbook with worked examples.</p></div>
+<div><h4>How it was checked</h4><p>The templates hold 536 formulas with no formula errors.</p>
+<h4 class="red">Known limit</h4><p>A template helps only if you recognise the question type first, so they include decision trees.</p></div></article>
+
+<article class="p"><h3>Ten study decks on management accounting papers</h3>
+<div><p>One deck per academic paper, with speaker notes, for Advanced Management Accounting.</p></div>
+<div><h4>How it was checked</h4><p>Tables were rebuilt from the papers. Decks on purely theoretical papers say that no data table exists.</p>
+<h4 class="red">What went wrong</h4><p>Early drafts had illustrative tables instead of the real ones, and one slide was labelled “Table 7” when it was not that table. Both were corrected.</p></div></article>
+
+<article class="p"><h3>Derivatives practice pages</h3>
+<div><p>Interactive exercises on option payoffs, spreads and binomial trees, with fully worked solutions, for Derivatives and Risk Management.</p></div>
+<div><h4 class="red" style="margin-top:0">Known limit</h4><p>The exam is open book but offline, so the pages are for practice beforehand, not for use on the day.</p></div></article>
+
+<article class="p"><h3>Group trip planner</h3>
+<div><p>A shared website and an Excel workbook for a trip with friends, both generated from one data file so they cannot disagree.</p></div>
+<div><h4 class="red" style="margin-top:0">What went wrong</h4><p>The AI filled the first version with a route and hotels from old notes that were only ideas. I had it wiped. It now records only what I confirm.</p></div></article>
+
+<article class="p"><h3>World Cup 2026 fantasy team</h3>
+<div><p>Advice on squad, budget and fixtures for a mini-league with friends.</p></div>
+<div><h4 class="red" style="margin-top:0">What went wrong</h4><p>Several player prices were wrong and I caught them. In a game with a fixed budget, one wrong price breaks the whole squad.</p></div></article>
+</div></section>
+
+<section class="band g" id="lessons"><div class="w">
+<h2>What the projects have in common</h2>
+<div class="two">
+<div><h3>Use rules first and AI for the rest</h3><p>The best invoice method was mostly ordinary code. It called the LLM for 6 of 50 invoices and beat the expensive model that read all of them.</p></div>
+<div><h3>Give the model the source</h3><p>Company facts cut the fashionable strategy answer from 72% to 11%. But a model inherits the errors in its source, as the help desk showed.</p></div>
+<div><h3>Check with something independent</h3><p>Asking the same model again proves little. Executed code, a ground truth or a second tool found the errors listed here.</p></div>
+<div><h3>Keep a person at the approval step</h3><p>The most serious mistakes looked finished. In accounting, whoever signs still has to be able to explain the number.</p></div>
+</div></div></section>
+</main>
+<footer><div class="w"><p>Diogo Lacerda. Updated 29 December 2026. All public code is on <a href="https://github.com/dvlacerda">GitHub</a>. Pokémon is a trademark of Nintendo; the Pokémon sites are unofficial student work.</p></div></footer>
+</body></html>
